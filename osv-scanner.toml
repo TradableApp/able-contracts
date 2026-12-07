@@ -39,6 +39,11 @@ effectiveUntil = 2027-02-28
 reason = "glob 13.0.7: required as ^13.0.6 by solhint; fixed only in glob 14.0.6, and the 13.x line has no fix. The advisory concerns brace expansion of ignore patterns, which solhint takes from this repository's own lint command and settings. Lint tooling only, run on a developer's machine or in CI."
 
 [[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+effectiveUntil = 2027-02-28
+reason = "glob 5.0.15, 7.1.7, 7.2.3, 8.1.0, 10.5.0, 13.0.7: fixed only in glob 14.0.6; required as ^5 by sc-istanbul and ^8 by mocha 10 (both under solidity-coverage), 7.1.7 by typechain, ^7 by globby and shelljs, ^10 by mocha 11 and hardhat-gas-reporter, and ^13 by solhint; none accepts 14. The advisory is an absolute ignore pattern being dropped when the root or cwd path contains braces; these tools glob this repository's own folders. Build, test and lint tooling only, run on a developer's machine or in CI."
+
+[[IgnoredVulns]]
 id = "GHSA-g3hv-75wg-m249"
 effectiveUntil = 2027-02-28
 reason = "minimatch 10.2.6, minimatch 9.0.9: fixed only in minimatch 11; required as ^9 and ^10 by glob, mocha, solhint and @openzeppelin/upgrades-core. Build and test tooling only, run on a developer's machine or in CI."
