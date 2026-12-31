@@ -39,6 +39,16 @@ effectiveUntil = 2027-02-28
 reason = "glob 13.0.7: required as ^13.0.6 by solhint; fixed only in glob 14.0.6, and the 13.x line has no fix. The advisory concerns brace expansion of ignore patterns, which solhint takes from this repository's own lint command and settings. Lint tooling only, run on a developer's machine or in CI."
 
 [[IgnoredVulns]]
+id = "GHSA-ph72-6qx5-m2gq"
+effectiveUntil = 2027-02-28
+reason = "glob 10.5.0, glob 13.0.7: fixed only in glob 15.0.5; required as ^10 by mocha 11 and hardhat-gas-reporter and as ^13.0.6 by solhint, and neither line has a fix. The advisory concerns the includeChildMatches: false option, which none of the three sets. Build and test tooling only, run on a developer's machine or in CI."
+
+[[IgnoredVulns]]
+id = "GHSA-w4g8-mp59-hhc3"
+effectiveUntil = 2027-02-28
+reason = "glob 10.5.0, glob 13.0.7: fixed only in glob 15.0.14; required as ^10 by mocha 11 and hardhat-gas-reporter and as ^13.0.6 by solhint, and neither line has a fix. The advisory concerns ignore rules passed to glob (childrenIgnored), and none of the three passes any. Build and test tooling only, run on a developer's machine or in CI."
+
+[[IgnoredVulns]]
 id = "GHSA-g3hv-75wg-m249"
 effectiveUntil = 2027-02-28
 reason = "minimatch 10.2.6, minimatch 9.0.9: fixed only in minimatch 11; required as ^9 and ^10 by glob, mocha, solhint and @openzeppelin/upgrades-core. Build and test tooling only, run on a developer's machine or in CI."
